@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 447"
+  short_description: "圈字破框：把照片收成居中的黑白小相片，奶油白圈字横贯破框"
+  default_prompt: "Use $xxd-panel-447 to turn my photo into Looping Frame Break artwork."

@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 447｜Looping Frame Break: keeps the photograph and places a small centred black-and-white snapshot below it, on a muted mid-tone ground taken from the photo, like an indie record sleeve. A cream-white monoline word loops across the snapshot and spills past the frame, so handwriting and snapshot weave in front of and behind each other. The ground stays greyed and low in contrast, cream-white the only light, quiet and intimate. Journal notes step diagonally above and below, with even margins and plain empty ground. The large word names a concrete object or place; the notes are casual jottings, not reflections, in any language, and Chinese, when used, is in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-447 or asks for a cream looping title or a muted record-sleeve collage from a photo.",
+  "short_description": "圈字破框：把照片收成居中的黑白小相片，奶油白圈字横贯破框",
+  "zh-CN": {
+    "name": "圈字破框",
+    "tagline": "把照片收成居中的黑白小相片，奶油白圈字横贯并破出相框。",
+    "look": "上半留着原照片的真实摄影风貌。下半用照片里取出的含灰中调单色作底，把主体裁成居中的小幅黑白矩形相片平贴上去，像独立唱片封套上的拼贴；奶油白的单线连笔大字横贯相片，字端越出相框落到色底，手迹和相片前后穿插。色相跟着照片走，锁在中调含灰、弱对比里，奶油白是仅有的亮色，看着怀旧、静谧、私密；相片略高于中心，沿中轴摆放，上下的小字沿对角错开作配重，图文和留白大致相当，边上都留出匀齐页边，图文不碰画边，空白不加装饰。大字是标题，取照片里的具体物件或地点，小字是手账随手记，不写感悟，都出自那支白笔；文字不限语种，用到中文时写简体。",
+    "traits": [
+      "居中黑白小相片",
+      "奶油白连笔破框",
+      "含灰中调单色底",
+      "对角错落的手账小字",
+      "唱片封套式拼贴"
+    ],
+    "good": [
+      "安静、裁小后仍认得的单个主体：窗边的人、打盹的猫、一把椅子、一只花瓶",
+      "能点出具体物件或地点的生活场景：桌上的相机、一杯茶、码头、一盏路灯",
+      "光线柔、本来偏灰的照片：晨雾、窗光、墙上的树影"
+    ],
+    "poor": [
+      "想让下半仍是彩色大照片，或要高对比、再加一种亮色",
+      "想要印刷字体、把大字关在相框里，或在空白处加装饰",
+      "小字要写成感悟，或标题不取具体物件和地点",
+      "人挤人的场面、满是招牌的街，小相片里认不出一件东西"
+    ]
+  },
+  "en": {
+    "name": "Looping Frame Break",
+    "tagline": "Places a small black-and-white snapshot on a grey ground, crossed by a cream word that breaks the frame.",
+    "look": "The upper half keeps the photograph as it was taken. The lower half lays a small centred black-and-white snapshot of the subject flat on a muted mid-tone ground taken from the photo, like an indie record sleeve, and a cream-white monoline word loops across the snapshot, its ends spilling past the frame onto the ground so the handwriting and the snapshot weave in front of and behind each other. The hue follows the photo but stays mid-key, softly greyed and low in contrast, cream-white the only light, nostalgic, quiet and intimate; the snapshot sits just above centre on a vertical axis, small notes stepping diagonally above and below as a counterweight, image and text about equal to the empty ground, with even margins, nothing touching the edges, and no decoration in the blanks. The large word is a title taken from a concrete object or place in the photo, and the small words are casual journal jottings, not reflections, written with the same white pen, in any language, with Chinese, when used, in simplified characters.",
+    "traits": [
+      "Small centred black-and-white snapshot",
+      "Cream monoline breaking the frame",
+      "Muted grey mid-tone ground",
+      "Diagonal journal notes",
+      "Record-sleeve collage"
+    ],
+    "good": [
+      "A quiet single subject that still reads when cropped small: a person by a window, a sleeping cat, a chair, a vase",
+      "An everyday scene that can name one object or place: a camera on a table, a cup of tea, a pier, a street lamp",
+      "A soft, already greyed photograph: morning mist, window light, leaf shadow on a wall"
+    ],
+    "poor": [
+      "Requests to keep a large colour photograph below, to raise the contrast, or to add another light colour",
+      "Requests for printed type, a title kept inside the frame, or decoration in the empty ground",
+      "Requests for reflective notes, or a title that is not a concrete object or place",
+      "A packed crowd or a street full of shop signs, where the small snapshot cannot single out a thing"
+    ]
+  },
+  "ja": {
+    "name": "輪字の破枠",
+    "tagline": "写真を中央の小さな白黒に切り、クリーム色の輪書きが枠を破って横切ります。",
+    "look": "上半分は、撮ったままの写真です。下半分は、写真から取った灰みのある中間調の単色を地にし、主体を中央の小さな白黒の矩形に切って平らに貼った、インディーズのレコードスリーブのようなコラージュで、クリーム色の途切れない細い大きな文字が写真を横切り、端は枠を出て地に落ち、筆跡と写真が前後に絡みます。色相は写真に沿い、中間調の灰みと弱い対比に固定され、クリーム色だけが明るい色で、懐かしく静かで私的で、写真は中心より少し上で縦軸に乗り、上下の小さな文字は斜めにずれて釣り合い、図と文字と余白はおおむね釣り合い、まわりに揃った余白を残して端に触れず、余白に飾りは足しません。大きな文字は題で、写真の中の具体的な物か場所を取り、小さな文字は手帖の走り書きで感想は書かず、同じ白いペンから出て、言語は限らず、中国語なら簡体字です。",
+    "traits": [
+      "中央の小さな白黒写真",
+      "枠を破るクリームの続け字",
+      "灰みの中間調の地",
+      "斜めにずれる手帖の小字",
+      "レコードスリーブのコラージュ"
+    ],
+    "good": [
+      "小さく切ってもわかる静かな単体：窓辺の人、居眠りする猫、椅子、花瓶",
+      "具体的な物か場所を指せる日常：机のカメラ、一杯の茶、桟橋、街灯",
+      "光が柔らかく、もともと灰みのある写真：朝霧、窓の光、壁の木漏れ日"
+    ],
+    "poor": [
+      "下半分を大きなカラー写真のままにしたい、コントラストを上げたい、明るい色をもう一つ足したい場合",
+      "印刷書体にしたい、大きな文字を枠の中に収めたい、余白を飾りたい場合",
+      "小さな文字を感想にしたい、題を具体的な物や場所から取らない場合",
+      "人で混む場面や看板だらけの通りで、小さな写真から物を取り出せない場合"
+    ]
+  },
+  "ko": {
+    "name": "틀밖 고리글",
+    "tagline": "사진을 가운데 작은 흑백으로 오리고, 크림색 고리 글자가 틀을 넘어 가로지릅니다.",
+    "look": "위쪽은 찍힌 그대로의 사진입니다. 아래쪽은 사진에서 가져온 잿빛 중간톤의 단색 바닥에, 주체를 가운데 작은 흑백 사각형으로 잘라 평평하게 붙인 인디 레코드 슬리브 같은 콜라주이고, 크림색의 끊기지 않는 가는 큰 글자가 사진을 가로지르며 끝이 틀 밖으로 나가 바닥에 떨어지고, 손글씨와 사진이 앞뒤로 엇갈립니다. 색은 사진을 따르되 잿빛 중간톤과 약한 대비로 잠기고, 크림색만 밝은색이라 옛스럽고 고요하고 사적이며, 사진은 중심보다 조금 위, 세로축 위에 두고, 위아래 작은 글자는 대각으로 엇갈려 균형을 맞추며, 그림과 글과 여백은 비슷하고, 가장자리에 고른 여백을 두어 끝에 닿지 않으며 빈자리에는 장식을 넣지 않습니다. 큰 글자는 제목으로 사진 속 구체적인 사물이나 장소를 가져오고, 작은 글자는 수첩의 메모라 감상을 쓰지 않으며 같은 흰 펜에서 나오고, 언어는 가리지 않고 중국어를 쓰면 간체입니다.",
+    "traits": [
+      "가운데 작은 흑백 사진",
+      "틀을 넘는 크림색 이어쓰기",
+      "잿빛 중간톤 바닥",
+      "대각으로 엇갈린 수첩 글",
+      "레코드 슬리브 콜라주"
+    ],
+    "good": [
+      "작게 잘라도 알아볼 조용한 하나: 창가의 사람, 낮잠 자는 고양이, 의자, 꽃병",
+      "구체적인 사물이나 장소를 집을 수 있는 일상: 탁자 위 카메라, 차 한 잔, 선창, 가로등",
+      "빛이 부드럽고 원래 잿빛인 사진: 아침 안개, 창빛, 벽의 나뭇잎 그림자"
+    ],
+    "poor": [
+      "아래쪽을 큰 컬러 사진으로 남기거나, 대비를 높이거나, 밝은색을 더하려는 경우",
+      "인쇄 서체를 쓰거나, 큰 글자를 틀 안에 가두거나, 빈자리에 장식을 넣으려는 경우",
+      "작은 글자를 감상으로 쓰거나, 제목이 구체적인 사물이나 장소가 아닌 경우",
+      "사람이 빽빽하거나 간판이 가득한 거리라, 작은 사진에서 사물을 집어낼 수 없는 경우"
+    ]
+  },
+  "ar": {
+    "name": "الحلقة الكاسرة",
+    "tagline": "يضع لقطة صغيرة بالأبيض والأسود على أرضية رمادية، يعبرها حرف كريمي يخرج عن الإطار.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت. يتحوّل النصف السفلي إلى ملصق على غلاف أسطوانة مستقلة: أرضية بلون مفرد مأخوذ من الصورة، رمادية خافتة في الدرجة الوسطى، وفوقها لقطة مستطيلة صغيرة بالأسود والأبيض في الوسط، ملصوقة بشكل مسطح، ويعبرها حرف كبير كريمي أبيض بخط متصل، تخرج أطرافه عن الإطار إلى الأرضية، فيتداخل الخط والصورة من أمام ومن خلف. تتبع الصبغة الصورة وتُقفل على درجة وسطى مغبرّة وتباين ضعيف، والكريمي الأبيض هو الضوء الوحيد، في مزاج من الحنين والهدوء والحميمية؛ تقف اللقطة أعلى الوسط قليلاً على محور عمودي، وتقع الكلمات الصغيرة فوقها وتحتها مائلة على قطر لتوازن الثقل، ويتقارب الرسم والنص مع الفراغ، بهوامش متساوية لا يمسّ فيها شيء الحافة، ومن دون زخرف في الفراغ. الحرف الكبير عنوان مأخوذ من شيء أو مكان بعينه في الصورة، والكلمات الصغيرة ملاحظات دفتر عابرة بلا خواطر، بالقلم الأبيض نفسه، وبأي لغة، والصينية إن استُعملت فبالأحرف المبسطة.",
+    "traits": [
+      "لقطة صغيرة بيضاء وسوداء في الوسط",
+      "خط كريمي متصل يخرج عن الإطار",
+      "أرضية رمادية متوسطة الدرجة",
+      "ملاحظات دفتر مائلة",
+      "ملصق غلاف أسطوانة"
+    ],
+    "good": [
+      "عنصر واحد هادئ يبقى واضحاً بعد القص: شخص عند نافذة، قطة نائمة، كرسي، مزهرية",
+      "مشهد يومي يُسمّى فيه شيء أو مكان: كاميرا على طاولة، فنجان شاي، رصيف، مصباح شارع",
+      "صورة ضوءها ليّن ومائلة إلى الرمادي: ضباب الصباح، ضوء نافذة، ظل أوراق على جدار"
+    ],
+    "poor": [
+      "طلب إبقاء صورة ملونة كبيرة في الأسفل، أو رفع التباين، أو إضافة لون فاتح آخر",
+      "طلب حروف طباعة، أو حصر العنوان داخل الإطار، أو زخرفة الفراغ",
+      "طلب ملاحظات تأملية، أو عنوان لا يسمي شيئاً أو مكاناً بعينه",
+      "حشد متراص أو شارع مليء بلافتات المحال، حيث لا يتبيّن في اللقطة الصغيرة شيء"
+    ]
+  }
+}
